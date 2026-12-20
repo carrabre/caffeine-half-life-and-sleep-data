@@ -1,0 +1,125 @@
+drink_slug,drink_name,category,serving_label,initial_caffeine_mg,bedtime_ceiling_mg,already_under_ceiling,cutoff_hours_fast_2h,cutoff_hours_typical_4h,cutoff_hours_slow_8h,cutoff_hours_pregnancy_ref_10_5h,latest_time_11pm_bed_fast_2h,latest_time_11pm_bed_typical_4h,latest_time_11pm_bed_slow_8h,source_short
+cold-brew-coffee,Cold Brew Coffee (Grande),coffee,473 ml (16 fl oz),205.00,15,false,7.55,15.09,30.18,39.61,3:27 PM,7:55 AM,>24h prior (day before),CSPI
+cold-brew-coffee,Cold Brew Coffee (Grande),coffee,473 ml (16 fl oz),205.00,25,false,6.07,12.14,24.28,31.87,4:56 PM,10:51 AM,>24h prior (day before),CSPI
+cold-brew-coffee,Cold Brew Coffee (Grande),coffee,473 ml (16 fl oz),205.00,50,false,4.07,8.14,16.28,21.37,6:56 PM,2:51 PM,6:43 AM,CSPI
+cold-brew-coffee,Cold Brew Coffee (Grande),coffee,473 ml (16 fl oz),205.00,100,false,2.07,4.14,8.28,10.87,8:56 PM,6:51 PM,2:43 PM,CSPI
+drip-coffee-maff,Drip Coffee (MAFF Japan Reference),coffee,240 ml (8 fl oz),144.00,15,false,6.53,13.05,26.10,34.26,4:28 PM,9:57 AM,>24h prior (day before),MAFF
+drip-coffee-maff,Drip Coffee (MAFF Japan Reference),coffee,240 ml (8 fl oz),144.00,25,false,5.05,10.10,20.21,26.52,5:57 PM,12:54 PM,2:47 AM,MAFF
+drip-coffee-maff,Drip Coffee (MAFF Japan Reference),coffee,240 ml (8 fl oz),144.00,50,false,3.05,6.10,12.21,16.02,7:57 PM,4:54 PM,10:47 AM,MAFF
+drip-coffee-maff,Drip Coffee (MAFF Japan Reference),coffee,240 ml (8 fl oz),144.00,100,false,1.05,2.10,4.21,5.52,9:57 PM,8:54 PM,6:47 PM,MAFF
+espresso-double,Espresso (Double Shot),coffee,60 ml (2 fl oz double),127.00,15,false,6.16,12.33,24.65,32.36,4:50 PM,10:40 AM,>24h prior (day before),USDA SR28 (14210)
+espresso-double,Espresso (Double Shot),coffee,60 ml (2 fl oz double),127.00,25,false,4.69,9.38,18.76,24.62,6:19 PM,1:37 PM,4:14 AM,USDA SR28 (14210)
+espresso-double,Espresso (Double Shot),coffee,60 ml (2 fl oz double),127.00,50,false,2.69,5.38,10.76,14.12,8:19 PM,5:37 PM,12:14 PM,USDA SR28 (14210)
+espresso-double,Espresso (Double Shot),coffee,60 ml (2 fl oz double),127.00,100,false,0.69,1.38,2.76,3.62,10:19 PM,9:37 PM,8:14 PM,USDA SR28 (14210)
+drip-coffee-usda,Drip Coffee (USDA SR28),coffee,237 ml (8 fl oz),95.00,15,false,5.33,10.65,21.30,27.96,5:40 PM,12:21 PM,1:42 AM,USDA SR28 (14209)
+drip-coffee-usda,Drip Coffee (USDA SR28),coffee,237 ml (8 fl oz),95.00,25,false,3.85,7.70,15.41,20.22,7:09 PM,3:18 PM,7:36 AM,USDA SR28 (14209)
+drip-coffee-usda,Drip Coffee (USDA SR28),coffee,237 ml (8 fl oz),95.00,50,false,1.85,3.70,7.41,9.72,9:09 PM,7:18 PM,3:36 PM,USDA SR28 (14209)
+drip-coffee-usda,Drip Coffee (USDA SR28),coffee,237 ml (8 fl oz),95.00,100,true,0.00,0.00,0.00,0.00,Anytime (<= ceiling),Anytime (<= ceiling),Anytime (<= ceiling),USDA SR28 (14209)
+matcha-4g,Matcha (Koicha / 4 g Powder),matcha,4 g powder (thick bowl),128.00,15,false,6.19,12.37,24.74,32.48,4:49 PM,10:38 AM,>24h prior (day before),MEXT (16035)
+matcha-4g,Matcha (Koicha / 4 g Powder),matcha,4 g powder (thick bowl),128.00,25,false,4.71,9.42,18.85,24.74,6:17 PM,1:35 PM,4:09 AM,MEXT (16035)
+matcha-4g,Matcha (Koicha / 4 g Powder),matcha,4 g powder (thick bowl),128.00,50,false,2.71,5.42,10.85,14.24,8:17 PM,5:35 PM,12:09 PM,MEXT (16035)
+matcha-4g,Matcha (Koicha / 4 g Powder),matcha,4 g powder (thick bowl),128.00,100,false,0.71,1.42,2.85,3.74,10:17 PM,9:35 PM,8:09 PM,MEXT (16035)
+matcha-3g,Matcha (Strong Latte / 3 g Powder),matcha,3 g powder (strong latte),96.00,15,false,5.36,10.71,21.42,28.12,5:39 PM,12:17 PM,1:35 AM,MEXT (16035)
+matcha-3g,Matcha (Strong Latte / 3 g Powder),matcha,3 g powder (strong latte),96.00,25,false,3.88,7.76,15.53,20.38,7:07 PM,3:14 PM,7:28 AM,MEXT (16035)
+matcha-3g,Matcha (Strong Latte / 3 g Powder),matcha,3 g powder (strong latte),96.00,50,false,1.88,3.76,7.53,9.88,9:07 PM,7:14 PM,3:28 PM,MEXT (16035)
+matcha-3g,Matcha (Strong Latte / 3 g Powder),matcha,3 g powder (strong latte),96.00,100,true,0.00,0.00,0.00,0.00,Anytime (<= ceiling),Anytime (<= ceiling),Anytime (<= ceiling),MEXT (16035)
+matcha-2g,Matcha (Standard Bowl / 2 g Powder),matcha,2 g powder (standard usucha),64.00,15,false,4.19,8.37,16.74,21.98,6:49 PM,2:38 PM,6:15 AM,MEXT (16035)
+matcha-2g,Matcha (Standard Bowl / 2 g Powder),matcha,2 g powder (standard usucha),64.00,25,false,2.71,5.42,10.85,14.24,8:17 PM,5:35 PM,12:09 PM,MEXT (16035)
+matcha-2g,Matcha (Standard Bowl / 2 g Powder),matcha,2 g powder (standard usucha),64.00,50,false,0.71,1.42,2.85,3.74,10:17 PM,9:35 PM,8:09 PM,MEXT (16035)
+matcha-2g,Matcha (Standard Bowl / 2 g Powder),matcha,2 g powder (standard usucha),64.00,100,true,0.00,0.00,0.00,0.00,Anytime (<= ceiling),Anytime (<= ceiling),Anytime (<= ceiling),MEXT (16035)
+matcha-1.5g,Matcha (MAFF Example / 1.5 g Powder),matcha,1.5 g powder (MAFF example),48.00,15,false,3.36,6.71,13.42,17.62,7:39 PM,4:17 PM,9:35 AM,MEXT (16035) / MAFF
+matcha-1.5g,Matcha (MAFF Example / 1.5 g Powder),matcha,1.5 g powder (MAFF example),48.00,25,false,1.88,3.76,7.53,9.88,9:07 PM,7:14 PM,3:28 PM,MEXT (16035) / MAFF
+matcha-1.5g,Matcha (MAFF Example / 1.5 g Powder),matcha,1.5 g powder (MAFF example),48.00,50,true,0.00,0.00,0.00,0.00,Anytime (<= ceiling),Anytime (<= ceiling),Anytime (<= ceiling),MEXT (16035) / MAFF
+matcha-1.5g,Matcha (MAFF Example / 1.5 g Powder),matcha,1.5 g powder (MAFF example),48.00,100,true,0.00,0.00,0.00,0.00,Anytime (<= ceiling),Anytime (<= ceiling),Anytime (<= ceiling),MEXT (16035) / MAFF
+matcha-1g,Matcha (Thin Bowl / 1 g Powder),matcha,1 g powder (light bowl),32.00,15,false,2.19,4.37,8.74,11.48,8:49 PM,6:38 PM,2:15 PM,MEXT (16035)
+matcha-1g,Matcha (Thin Bowl / 1 g Powder),matcha,1 g powder (light bowl),32.00,25,false,0.71,1.42,2.85,3.74,10:17 PM,9:35 PM,8:09 PM,MEXT (16035)
+matcha-1g,Matcha (Thin Bowl / 1 g Powder),matcha,1 g powder (light bowl),32.00,50,true,0.00,0.00,0.00,0.00,Anytime (<= ceiling),Anytime (<= ceiling),Anytime (<= ceiling),MEXT (16035)
+matcha-1g,Matcha (Thin Bowl / 1 g Powder),matcha,1 g powder (light bowl),32.00,100,true,0.00,0.00,0.00,0.00,Anytime (<= ceiling),Anytime (<= ceiling),Anytime (<= ceiling),MEXT (16035)
+gyokuro,Gyokuro (Shade-Grown Green Tea),loose-leaf-tea,60 ml (concentrated steep),96.00,15,false,5.36,10.71,21.42,28.12,5:39 PM,12:17 PM,1:35 AM,MAFF
+gyokuro,Gyokuro (Shade-Grown Green Tea),loose-leaf-tea,60 ml (concentrated steep),96.00,25,false,3.88,7.76,15.53,20.38,7:07 PM,3:14 PM,7:28 AM,MAFF
+gyokuro,Gyokuro (Shade-Grown Green Tea),loose-leaf-tea,60 ml (concentrated steep),96.00,50,false,1.88,3.76,7.53,9.88,9:07 PM,7:14 PM,3:28 PM,MAFF
+gyokuro,Gyokuro (Shade-Grown Green Tea),loose-leaf-tea,60 ml (concentrated steep),96.00,100,true,0.00,0.00,0.00,0.00,Anytime (<= ceiling),Anytime (<= ceiling),Anytime (<= ceiling),MAFF
+black-tea,Black Tea / Wakocha,loose-leaf-tea,240 ml (8 fl oz),72.00,15,false,4.53,9.05,18.10,23.76,6:28 PM,1:57 PM,4:54 AM,MAFF
+black-tea,Black Tea / Wakocha,loose-leaf-tea,240 ml (8 fl oz),72.00,25,false,3.05,6.10,12.21,16.02,7:57 PM,4:54 PM,10:47 AM,MAFF
+black-tea,Black Tea / Wakocha,loose-leaf-tea,240 ml (8 fl oz),72.00,50,false,1.05,2.10,4.21,5.52,9:57 PM,8:54 PM,6:47 PM,MAFF
+black-tea,Black Tea / Wakocha,loose-leaf-tea,240 ml (8 fl oz),72.00,100,true,0.00,0.00,0.00,0.00,Anytime (<= ceiling),Anytime (<= ceiling),Anytime (<= ceiling),MAFF
+oolong-brewed,Oolong Tea (Brewed),loose-leaf-tea,240 ml (8 fl oz),48.00,15,false,3.36,6.71,13.42,17.62,7:39 PM,4:17 PM,9:35 AM,MAFF
+oolong-brewed,Oolong Tea (Brewed),loose-leaf-tea,240 ml (8 fl oz),48.00,25,false,1.88,3.76,7.53,9.88,9:07 PM,7:14 PM,3:28 PM,MAFF
+oolong-brewed,Oolong Tea (Brewed),loose-leaf-tea,240 ml (8 fl oz),48.00,50,true,0.00,0.00,0.00,0.00,Anytime (<= ceiling),Anytime (<= ceiling),Anytime (<= ceiling),MAFF
+oolong-brewed,Oolong Tea (Brewed),loose-leaf-tea,240 ml (8 fl oz),48.00,100,true,0.00,0.00,0.00,0.00,Anytime (<= ceiling),Anytime (<= ceiling),Anytime (<= ceiling),MAFF
+sencha-240ml,Sencha (8 fl oz Mug),loose-leaf-tea,240 ml (8 fl oz),48.00,15,false,3.36,6.71,13.42,17.62,7:39 PM,4:17 PM,9:35 AM,MAFF
+sencha-240ml,Sencha (8 fl oz Mug),loose-leaf-tea,240 ml (8 fl oz),48.00,25,false,1.88,3.76,7.53,9.88,9:07 PM,7:14 PM,3:28 PM,MAFF
+sencha-240ml,Sencha (8 fl oz Mug),loose-leaf-tea,240 ml (8 fl oz),48.00,50,true,0.00,0.00,0.00,0.00,Anytime (<= ceiling),Anytime (<= ceiling),Anytime (<= ceiling),MAFF
+sencha-240ml,Sencha (8 fl oz Mug),loose-leaf-tea,240 ml (8 fl oz),48.00,100,true,0.00,0.00,0.00,0.00,Anytime (<= ceiling),Anytime (<= ceiling),Anytime (<= ceiling),MAFF
+sencha-200ml,Sencha (Standard Cup),loose-leaf-tea,200 ml (standard cup),40.00,15,false,2.83,5.66,11.32,14.86,8:10 PM,5:20 PM,11:41 AM,MAFF
+sencha-200ml,Sencha (Standard Cup),loose-leaf-tea,200 ml (standard cup),40.00,25,false,1.36,2.71,5.42,7.12,9:39 PM,8:17 PM,5:35 PM,MAFF
+sencha-200ml,Sencha (Standard Cup),loose-leaf-tea,200 ml (standard cup),40.00,50,true,0.00,0.00,0.00,0.00,Anytime (<= ceiling),Anytime (<= ceiling),Anytime (<= ceiling),MAFF
+sencha-200ml,Sencha (Standard Cup),loose-leaf-tea,200 ml (standard cup),40.00,100,true,0.00,0.00,0.00,0.00,Anytime (<= ceiling),Anytime (<= ceiling),Anytime (<= ceiling),MAFF
+hojicha,Hojicha (Roasted Green Tea),loose-leaf-tea,200 ml (standard cup),40.00,15,false,2.83,5.66,11.32,14.86,8:10 PM,5:20 PM,11:41 AM,MAFF
+hojicha,Hojicha (Roasted Green Tea),loose-leaf-tea,200 ml (standard cup),40.00,25,false,1.36,2.71,5.42,7.12,9:39 PM,8:17 PM,5:35 PM,MAFF
+hojicha,Hojicha (Roasted Green Tea),loose-leaf-tea,200 ml (standard cup),40.00,50,true,0.00,0.00,0.00,0.00,Anytime (<= ceiling),Anytime (<= ceiling),Anytime (<= ceiling),MAFF
+hojicha,Hojicha (Roasted Green Tea),loose-leaf-tea,200 ml (standard cup),40.00,100,true,0.00,0.00,0.00,0.00,Anytime (<= ceiling),Anytime (<= ceiling),Anytime (<= ceiling),MAFF
+bancha,Bancha (Late-Harvest Green Tea),loose-leaf-tea,240 ml (8 fl oz),24.00,15,false,1.36,2.71,5.42,7.12,9:39 PM,8:17 PM,5:35 PM,MEXT
+bancha,Bancha (Late-Harvest Green Tea),loose-leaf-tea,240 ml (8 fl oz),24.00,25,true,0.00,0.00,0.00,0.00,Anytime (<= ceiling),Anytime (<= ceiling),Anytime (<= ceiling),MEXT
+bancha,Bancha (Late-Harvest Green Tea),loose-leaf-tea,240 ml (8 fl oz),24.00,50,true,0.00,0.00,0.00,0.00,Anytime (<= ceiling),Anytime (<= ceiling),Anytime (<= ceiling),MEXT
+bancha,Bancha (Late-Harvest Green Tea),loose-leaf-tea,240 ml (8 fl oz),24.00,100,true,0.00,0.00,0.00,0.00,Anytime (<= ceiling),Anytime (<= ceiling),Anytime (<= ceiling),MEXT
+kukicha,Kukicha (Twig & Stem Tea),loose-leaf-tea,200 ml (standard cup),22.00,15,false,1.11,2.21,4.42,5.80,9:54 PM,8:47 PM,6:35 PM,Steeped Ref
+kukicha,Kukicha (Twig & Stem Tea),loose-leaf-tea,200 ml (standard cup),22.00,25,true,0.00,0.00,0.00,0.00,Anytime (<= ceiling),Anytime (<= ceiling),Anytime (<= ceiling),Steeped Ref
+kukicha,Kukicha (Twig & Stem Tea),loose-leaf-tea,200 ml (standard cup),22.00,50,true,0.00,0.00,0.00,0.00,Anytime (<= ceiling),Anytime (<= ceiling),Anytime (<= ceiling),Steeped Ref
+kukicha,Kukicha (Twig & Stem Tea),loose-leaf-tea,200 ml (standard cup),22.00,100,true,0.00,0.00,0.00,0.00,Anytime (<= ceiling),Anytime (<= ceiling),Anytime (<= ceiling),Steeped Ref
+genmaicha,Genmaicha (Green Tea with Toasted Rice),loose-leaf-tea,200 ml (standard cup),20.00,15,false,0.83,1.66,3.32,4.36,10:10 PM,9:20 PM,7:41 PM,MAFF
+genmaicha,Genmaicha (Green Tea with Toasted Rice),loose-leaf-tea,200 ml (standard cup),20.00,25,true,0.00,0.00,0.00,0.00,Anytime (<= ceiling),Anytime (<= ceiling),Anytime (<= ceiling),MAFF
+genmaicha,Genmaicha (Green Tea with Toasted Rice),loose-leaf-tea,200 ml (standard cup),20.00,50,true,0.00,0.00,0.00,0.00,Anytime (<= ceiling),Anytime (<= ceiling),Anytime (<= ceiling),MAFF
+genmaicha,Genmaicha (Green Tea with Toasted Rice),loose-leaf-tea,200 ml (standard cup),20.00,100,true,0.00,0.00,0.00,0.00,Anytime (<= ceiling),Anytime (<= ceiling),Anytime (<= ceiling),MAFF
+oi-ocha-koicha-600ml,Ito En Oi Ocha Koi-cha (Bold PET),bottled-tea,600 ml bottle,120.00,15,false,6.00,12.00,24.00,31.50,5:00 PM,11:00 AM,Prev day 11:00 PM,Ito En Label
+oi-ocha-koicha-600ml,Ito En Oi Ocha Koi-cha (Bold PET),bottled-tea,600 ml bottle,120.00,25,false,4.53,9.05,18.10,23.76,6:28 PM,1:57 PM,4:54 AM,Ito En Label
+oi-ocha-koicha-600ml,Ito En Oi Ocha Koi-cha (Bold PET),bottled-tea,600 ml bottle,120.00,50,false,2.53,5.05,10.10,13.26,8:28 PM,5:57 PM,12:54 PM,Ito En Label
+oi-ocha-koicha-600ml,Ito En Oi Ocha Koi-cha (Bold PET),bottled-tea,600 ml bottle,120.00,100,false,0.53,1.05,2.10,2.76,10:28 PM,9:57 PM,8:54 PM,Ito En Label
+pokka-sanpin-600ml,Okinawa Pokka Sanpin Jasmine Tea (PET),bottled-tea,600 ml bottle,90.00,15,false,5.17,10.34,20.68,27.14,5:50 PM,12:40 PM,2:19 AM,Pokka Label
+pokka-sanpin-600ml,Okinawa Pokka Sanpin Jasmine Tea (PET),bottled-tea,600 ml bottle,90.00,25,false,3.70,7.39,14.78,19.40,7:18 PM,3:36 PM,8:13 AM,Pokka Label
+pokka-sanpin-600ml,Okinawa Pokka Sanpin Jasmine Tea (PET),bottled-tea,600 ml bottle,90.00,50,false,1.70,3.39,6.78,8.90,9:18 PM,7:36 PM,4:13 PM,Pokka Label
+pokka-sanpin-600ml,Okinawa Pokka Sanpin Jasmine Tea (PET),bottled-tea,600 ml bottle,90.00,100,true,0.00,0.00,0.00,0.00,Anytime (<= ceiling),Anytime (<= ceiling),Anytime (<= ceiling),Pokka Label
+oi-ocha-green-600ml,Ito En Oi Ocha Green Tea (PET),bottled-tea,600 ml bottle,78.00,15,false,4.76,9.51,19.03,24.97,6:15 PM,1:29 PM,3:58 AM,Ito En Label
+oi-ocha-green-600ml,Ito En Oi Ocha Green Tea (PET),bottled-tea,600 ml bottle,78.00,25,false,3.28,6.57,13.13,17.24,7:43 PM,4:26 PM,9:52 AM,Ito En Label
+oi-ocha-green-600ml,Ito En Oi Ocha Green Tea (PET),bottled-tea,600 ml bottle,78.00,50,false,1.28,2.57,5.13,6.74,9:43 PM,8:26 PM,5:52 PM,Ito En Label
+oi-ocha-green-600ml,Ito En Oi Ocha Green Tea (PET),bottled-tea,600 ml bottle,78.00,100,true,0.00,0.00,0.00,0.00,Anytime (<= ceiling),Anytime (<= ceiling),Anytime (<= ceiling),Ito En Label
+oi-ocha-hojicha-600ml,Ito En Oi Ocha Hojicha (PET),bottled-tea,600 ml bottle,78.00,15,false,4.76,9.51,19.03,24.97,6:15 PM,1:29 PM,3:58 AM,Ito En Label
+oi-ocha-hojicha-600ml,Ito En Oi Ocha Hojicha (PET),bottled-tea,600 ml bottle,78.00,25,false,3.28,6.57,13.13,17.24,7:43 PM,4:26 PM,9:52 AM,Ito En Label
+oi-ocha-hojicha-600ml,Ito En Oi Ocha Hojicha (PET),bottled-tea,600 ml bottle,78.00,50,false,1.28,2.57,5.13,6.74,9:43 PM,8:26 PM,5:52 PM,Ito En Label
+oi-ocha-hojicha-600ml,Ito En Oi Ocha Hojicha (PET),bottled-tea,600 ml bottle,78.00,100,true,0.00,0.00,0.00,0.00,Anytime (<= ceiling),Anytime (<= ceiling),Anytime (<= ceiling),Ito En Label
+kirin-namacha-600ml,Kirin Namacha Green Tea (PET),bottled-tea,600 ml bottle,60.00,15,false,4.00,8.00,16.00,21.00,7:00 PM,3:00 PM,7:00 AM,Kirin Label
+kirin-namacha-600ml,Kirin Namacha Green Tea (PET),bottled-tea,600 ml bottle,60.00,25,false,2.53,5.05,10.10,13.26,8:28 PM,5:57 PM,12:54 PM,Kirin Label
+kirin-namacha-600ml,Kirin Namacha Green Tea (PET),bottled-tea,600 ml bottle,60.00,50,false,0.53,1.05,2.10,2.76,10:28 PM,9:57 PM,8:54 PM,Kirin Label
+kirin-namacha-600ml,Kirin Namacha Green Tea (PET),bottled-tea,600 ml bottle,60.00,100,true,0.00,0.00,0.00,0.00,Anytime (<= ceiling),Anytime (<= ceiling),Anytime (<= ceiling),Kirin Label
+ito-en-oolong-500ml,Ito En Oolong Tea (PET),bottled-tea,500 ml bottle,60.00,15,false,4.00,8.00,16.00,21.00,7:00 PM,3:00 PM,7:00 AM,Ito En Label
+ito-en-oolong-500ml,Ito En Oolong Tea (PET),bottled-tea,500 ml bottle,60.00,25,false,2.53,5.05,10.10,13.26,8:28 PM,5:57 PM,12:54 PM,Ito En Label
+ito-en-oolong-500ml,Ito En Oolong Tea (PET),bottled-tea,500 ml bottle,60.00,50,false,0.53,1.05,2.10,2.76,10:28 PM,9:57 PM,8:54 PM,Ito En Label
+ito-en-oolong-500ml,Ito En Oolong Tea (PET),bottled-tea,500 ml bottle,60.00,100,true,0.00,0.00,0.00,0.00,Anytime (<= ceiling),Anytime (<= ceiling),Anytime (<= ceiling),Ito En Label
+ayataka-mineral-650ml,Coca-Cola Ayataka Mineral Green Tea (650 ml),bottled-tea,650 ml bottle,45.50,15,false,3.20,6.40,12.81,16.81,7:48 PM,4:36 PM,10:12 AM,Coca-Cola JP Label
+ayataka-mineral-650ml,Coca-Cola Ayataka Mineral Green Tea (650 ml),bottled-tea,650 ml bottle,45.50,25,false,1.73,3.46,6.91,9.07,9:16 PM,7:33 PM,4:05 PM,Coca-Cola JP Label
+ayataka-mineral-650ml,Coca-Cola Ayataka Mineral Green Tea (650 ml),bottled-tea,650 ml bottle,45.50,50,true,0.00,0.00,0.00,0.00,Anytime (<= ceiling),Anytime (<= ceiling),Anytime (<= ceiling),Coca-Cola JP Label
+ayataka-mineral-650ml,Coca-Cola Ayataka Mineral Green Tea (650 ml),bottled-tea,650 ml bottle,45.50,100,true,0.00,0.00,0.00,0.00,Anytime (<= ceiling),Anytime (<= ceiling),Anytime (<= ceiling),Coca-Cola JP Label
+ayataka-mineral-525ml,Coca-Cola Ayataka Mineral Green Tea (525 ml),bottled-tea,525 ml bottle,36.75,15,false,2.59,5.17,10.34,13.57,8:25 PM,5:50 PM,12:39 PM,Coca-Cola JP Label
+ayataka-mineral-525ml,Coca-Cola Ayataka Mineral Green Tea (525 ml),bottled-tea,525 ml bottle,36.75,25,false,1.11,2.22,4.45,5.84,9:53 PM,8:47 PM,6:33 PM,Coca-Cola JP Label
+ayataka-mineral-525ml,Coca-Cola Ayataka Mineral Green Tea (525 ml),bottled-tea,525 ml bottle,36.75,50,true,0.00,0.00,0.00,0.00,Anytime (<= ceiling),Anytime (<= ceiling),Anytime (<= ceiling),Coca-Cola JP Label
+ayataka-mineral-525ml,Coca-Cola Ayataka Mineral Green Tea (525 ml),bottled-tea,525 ml bottle,36.75,100,true,0.00,0.00,0.00,0.00,Anytime (<= ceiling),Anytime (<= ceiling),Anytime (<= ceiling),Coca-Cola JP Label
+oi-ocha-genmaicha-600ml,Ito En Oi Ocha Genmaicha (PET),bottled-tea,600 ml bottle,30.00,15,false,2.00,4.00,8.00,10.50,9:00 PM,7:00 PM,3:00 PM,Ito En Label
+oi-ocha-genmaicha-600ml,Ito En Oi Ocha Genmaicha (PET),bottled-tea,600 ml bottle,30.00,25,false,0.53,1.05,2.10,2.76,10:28 PM,9:57 PM,8:54 PM,Ito En Label
+oi-ocha-genmaicha-600ml,Ito En Oi Ocha Genmaicha (PET),bottled-tea,600 ml bottle,30.00,50,true,0.00,0.00,0.00,0.00,Anytime (<= ceiling),Anytime (<= ceiling),Anytime (<= ceiling),Ito En Label
+oi-ocha-genmaicha-600ml,Ito En Oi Ocha Genmaicha (PET),bottled-tea,600 ml bottle,30.00,100,true,0.00,0.00,0.00,0.00,Anytime (<= ceiling),Anytime (<= ceiling),Anytime (<= ceiling),Ito En Label
+mugicha,Mugicha (Roasted Barley Tisane),caffeine-free,250 ml (standard glass),0.00,15,true,0.00,0.00,0.00,0.00,Anytime (<= ceiling),Anytime (<= ceiling),Anytime (<= ceiling),Ito En / MEXT
+mugicha,Mugicha (Roasted Barley Tisane),caffeine-free,250 ml (standard glass),0.00,25,true,0.00,0.00,0.00,0.00,Anytime (<= ceiling),Anytime (<= ceiling),Anytime (<= ceiling),Ito En / MEXT
+mugicha,Mugicha (Roasted Barley Tisane),caffeine-free,250 ml (standard glass),0.00,50,true,0.00,0.00,0.00,0.00,Anytime (<= ceiling),Anytime (<= ceiling),Anytime (<= ceiling),Ito En / MEXT
+mugicha,Mugicha (Roasted Barley Tisane),caffeine-free,250 ml (standard glass),0.00,100,true,0.00,0.00,0.00,0.00,Anytime (<= ceiling),Anytime (<= ceiling),Anytime (<= ceiling),Ito En / MEXT
+sobacha,Sobacha (Roasted Buckwheat Tea),caffeine-free,250 ml (standard glass),0.00,15,true,0.00,0.00,0.00,0.00,Anytime (<= ceiling),Anytime (<= ceiling),Anytime (<= ceiling),Ito En
+sobacha,Sobacha (Roasted Buckwheat Tea),caffeine-free,250 ml (standard glass),0.00,25,true,0.00,0.00,0.00,0.00,Anytime (<= ceiling),Anytime (<= ceiling),Anytime (<= ceiling),Ito En
+sobacha,Sobacha (Roasted Buckwheat Tea),caffeine-free,250 ml (standard glass),0.00,50,true,0.00,0.00,0.00,0.00,Anytime (<= ceiling),Anytime (<= ceiling),Anytime (<= ceiling),Ito En
+sobacha,Sobacha (Roasted Buckwheat Tea),caffeine-free,250 ml (standard glass),0.00,100,true,0.00,0.00,0.00,0.00,Anytime (<= ceiling),Anytime (<= ceiling),Anytime (<= ceiling),Ito En
+kenko-mineral-mugicha-650ml,Ito En Kenko Mineral Mugicha (PET),caffeine-free,650 ml bottle,0.00,15,true,0.00,0.00,0.00,0.00,Anytime (<= ceiling),Anytime (<= ceiling),Anytime (<= ceiling),Ito En Label
+kenko-mineral-mugicha-650ml,Ito En Kenko Mineral Mugicha (PET),caffeine-free,650 ml bottle,0.00,25,true,0.00,0.00,0.00,0.00,Anytime (<= ceiling),Anytime (<= ceiling),Anytime (<= ceiling),Ito En Label
+kenko-mineral-mugicha-650ml,Ito En Kenko Mineral Mugicha (PET),caffeine-free,650 ml bottle,0.00,50,true,0.00,0.00,0.00,0.00,Anytime (<= ceiling),Anytime (<= ceiling),Anytime (<= ceiling),Ito En Label
+kenko-mineral-mugicha-650ml,Ito En Kenko Mineral Mugicha (PET),caffeine-free,650 ml bottle,0.00,100,true,0.00,0.00,0.00,0.00,Anytime (<= ceiling),Anytime (<= ceiling),Anytime (<= ceiling),Ito En Label
+namacha-caffeine-free-430ml,Kirin Namacha Caffeine Free (PET),caffeine-free,430 ml bottle,0.00,15,true,0.00,0.00,0.00,0.00,Anytime (<= ceiling),Anytime (<= ceiling),Anytime (<= ceiling),Kirin Label
+namacha-caffeine-free-430ml,Kirin Namacha Caffeine Free (PET),caffeine-free,430 ml bottle,0.00,25,true,0.00,0.00,0.00,0.00,Anytime (<= ceiling),Anytime (<= ceiling),Anytime (<= ceiling),Kirin Label
+namacha-caffeine-free-430ml,Kirin Namacha Caffeine Free (PET),caffeine-free,430 ml bottle,0.00,50,true,0.00,0.00,0.00,0.00,Anytime (<= ceiling),Anytime (<= ceiling),Anytime (<= ceiling),Kirin Label
+namacha-caffeine-free-430ml,Kirin Namacha Caffeine Free (PET),caffeine-free,430 ml bottle,0.00,100,true,0.00,0.00,0.00,0.00,Anytime (<= ceiling),Anytime (<= ceiling),Anytime (<= ceiling),Kirin Label

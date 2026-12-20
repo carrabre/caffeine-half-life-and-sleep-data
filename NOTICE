@@ -1,0 +1,79 @@
+Caffeine Half-Life, Pharmacokinetic Decay & Sleep Cutoff Open Data (v1.0.0)
+
+Source & Reference Attribution Notice (CC BY 4.0):
+
+1. European Food Safety Authority (EFSA) — Scientific Opinion on the Safety of
+   Caffeine & EFSA Explains Caffeine (2015):
+   - Healthy adult caffeine half-life: ~4 hours average, 2-8 hours range;
+     single 100 mg bedtime dose sleep-duration reference; effects starting
+     15-30 minutes after intake.
+   - https://www.efsa.europa.eu/sites/default/files/corporate_publications/files/efsaexplainscaffeine150527.pdf
+   - https://www.efsa.europa.eu/en/topics/topic/caffeine
+
+2. Drake, C., Roehrs, T., Shambroom, J., & Roth, T. (2013):
+   - "Caffeine Effects on Sleep Taken 0, 3, or 6 Hours before Going to Bed",
+     Journal of Clinical Sleep Medicine, 9(11), 1195-1200.
+   - https://pmc.ncbi.nlm.nih.gov/articles/PMC3805807/
+
+3. Knutti, R., Rothweiler, H., & Schlatter, C. (1982):
+   - "The effect of pregnancy on the pharmacokinetics of caffeine",
+     Archives of Toxicology. Supplement, 5, 187-192 (PMID 6954898).
+   - Mean half-life ~10.5 hours in the last 4 weeks of pregnancy vs ~3 hours
+     in non-pregnant women.
+   - https://doi.org/10.1007/978-3-642-68511-8_33
+
+4. Harvard T.H. Chan School of Public Health — The Nutrition Source (Caffeine):
+   - Modifiers of caffeine metabolism (smoking accelerates clearance; oral
+     contraceptives and pregnancy slow clearance).
+   - https://nutritionsource.hsph.harvard.edu/caffeine/
+
+5. Systematic Analysis of Caffeine Pharmacokinetics (2021):
+   - Frontiers in Pharmacology, 12:752826 (smoking, oral contraceptives, liver
+     cirrhosis effects on clearance).
+   - https://doi.org/10.3389/fphar.2021.752826
+
+6. U.S. Food & Drug Administration (FDA):
+   - "Spilling the Beans: How Much Caffeine is Too Much?" (400 mg/day healthy
+     adult reference ceiling; individual sensitivity and sleep signs).
+   - https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much
+
+7. Japan Ministry of Agriculture, Forestry and Fisheries (MAFF) — Caffeine in Foods:
+   - Reference brew caffeine figures for sencha, gyokuro, hojicha, genmaicha,
+     oolong, black tea, and drip coffee.
+   - https://www.maff.go.jp/j/syouan/seisaku/risk_analysis/priority/hazard_chem/caffeine.html
+
+8. Japan Ministry of Education, Culture, Sports, Science and Technology (MEXT) —
+   Standard Tables of Food Composition in Japan:
+   - Matcha powder, Item 16035 (3.2 g caffeine / 100 g = 32 mg/g):
+     https://fooddb.mext.go.jp/details/foodInfo.pl?ITEM_NO=16_16035_7&VIEW_POPUP=1
+   - Brewed bancha & grain tisane reference entries:
+     https://fooddb.mext.go.jp/
+
+9. U.S. Department of Agriculture (USDA) — National Nutrient Database for Standard
+   Reference, Release 28 (SR28), Beverages (Group 14):
+   - Brewed coffee, Item 14209 (40 mg / 100 g; ~95 mg per 237 g / 8 fl oz):
+     https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg14.pdf#page=548
+   - Espresso, Item 14210 (212 mg / 100 g; ~127 mg per 60 g / 2 fl oz double):
+     https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg14.pdf#page=541
+
+10. Center for Science in the Public Interest (CSPI) — Caffeine Chart:
+    - Cold brew coffee benchmark (~205 mg per 16 fl oz / 473 ml grande):
+      https://cspi.org/article/how-much-caffeine-coffee-tea-soda-and-other-foods
+
+11. Japanese Beverage Manufacturer Nutrition Labels & FAQs:
+    - Ito En (Oi Ocha Green Tea, Koi-cha, Hojicha, Genmaicha, Oolong, Kenko Mineral
+      Mugicha; caffeine-free grain tea FAQ): https://www.itoen.jp/customer/faq/38826/
+    - Kirin (Namacha, Namacha Caffeine Free): https://www.kirin.co.jp/softdrink/namacha/
+    - Coca-Cola Japan (Ayataka Mineral Green Tea): https://www.ayataka.jp/
+    - Pokka Sapporo (Okinawa Pokka Sanpin Tea): https://www.pokkasapporo-fb.jp/products/
+
+12. Peer-Reviewed Matcha Sample Range Reference:
+    - Ten-product matcha caffeine range (17.74-35.01 mg/g):
+      https://doi.org/10.1007/s11130-023-01121-2
+
+13. Compiled, verified, and formatted by Prefectures Tea:
+    - https://www.prefecturestea.com/learn/matcha-before-bed
+    - https://www.prefecturestea.com/japanese-tea-caffeine-calculator
+
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+See LICENSE for the full legal text.

@@ -1,0 +1,54 @@
+{
+  "title": "Caffeine Half-Life, Pharmacokinetic Decay & Sleep Cutoff Open Data (CSV, JSON, CLI & Printable Reference Charts)",
+  "upload_type": "dataset",
+  "description": "<p>Open, source-verified dataset modeling caffeine half-life decay and bedtime cutoff schedules across 31 coffees, matcha servings, brewed Japanese loose-leaf teas, Japanese konbini PET bottled teas, and naturally caffeine-free evening tisanes.</p><ul><li><strong>31 Verified Drinks (<code>data/caffeine-drinks.csv</code> &amp; <code>data/caffeine-drinks.json</code>):</strong> Exact serving sizes, caffeine doses (mg), concentration basis, and primary government/manufacturer sources (MAFF, MEXT Item 16035, USDA SR28 Items 14209 &amp; 14210, CSPI, Ito En, Kirin, Coca-Cola Japan, Pokka Sapporo).</li><li><strong>EFSA Half-Life Decay Matrix (<code>data/efsa-half-life-decay-matrix.csv</code>):</strong> 128 rows covering 32 half-hourly and hourly timepoints (0-24 hours) across EFSA (2015) fast (2 h), typical (4 h), and slow (8 h) adult half-lives plus the Knutti et al. (1982) 10.5 h late-pregnancy reference note.</li><li><strong>Bedtime Cutoff Schedule (<code>data/bedtime-cutoff-schedule.csv</code>):</strong> 124 rows giving exact cutoff hours before bedtime and latest consumption clock times (11:00 PM bedtime example) to stay under 15, 25, 50, and 100 mg bedtime ceilings across all 31 drinks.</li><li><strong>Zero-Dependency Python 3 CLI &amp; Validator (<code>scripts/caffeine_cutoff.py</code>, <code>scripts/validate_data.py</code>):</strong> Compute personalized caffeine decay and cutoff times from the command line and verify full mathematical parity across all exports.</li><li><strong>Editorial Wall Chart &amp; Printable PDF (Release v1.0.0):</strong> 1600x2000 RGB wall chart PNG (<code>caffeine-half-life-bedtime-chart.png</code>) and 1-page printable US Letter vector PDF (<code>caffeine-half-life-bedtime-chart.pdf</code>).</li></ul>",
+  "creators": [
+    {
+      "name": "Carrabre, Alex",
+      "affiliation": "Prefectures Tea"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "version": "1.0.0",
+  "keywords": [
+    "caffeine",
+    "sleep",
+    "half-life",
+    "csv",
+    "json",
+    "open-data",
+    "matcha",
+    "coffee",
+    "EFSA",
+    "pharmacokinetics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://www.prefecturestea.com/learn/matcha-before-bed",
+      "relation": "isSupplementTo",
+      "resource_type": "other",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://www.prefecturestea.com/japanese-tea-caffeine-calculator",
+      "relation": "isSupplementTo",
+      "resource_type": "other",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://www.prefecturestea.com/coffee-to-matcha-switch-planner",
+      "relation": "isSupplementTo",
+      "resource_type": "other",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/carrabre/japanese-tea-brewing-and-caffeine-data",
+      "relation": "references",
+      "resource_type": "dataset",
+      "scheme": "url"
+    }
+  ],
+  "notes": "Compiled from public scientific assessments (EFSA 2015, Drake et al. 2013, Knutti et al. 1982, Harvard T.H. Chan School of Public Health) and official food composition tables (MAFF, MEXT, USDA SR28, CSPI). Simplified first-order pharmacokinetic model for educational reference only, not medical advice."
+}

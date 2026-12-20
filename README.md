@@ -16,6 +16,8 @@ Download ready-to-print reference charts from the [GitHub Release `v1.0.0`](http
 
 - **`caffeine-half-life-bedtime-chart.png`** — High-resolution `1600×2000` editorial wall chart (RGB PNG) comparing EFSA 2 h / 4 h / 8 h decay curves, bedtime remaining caffeine, and cutoff times for 11:00 PM sleep.
 - **`caffeine-half-life-bedtime-chart.pdf`** — 1-page printable **US Letter** (`8.5 × 11 in`, `612×792 pt`) vector reference sheet with full decay curves, cutoff schedule, and evening zero-caffeine swaps.
+- **Interactive Web Calculator (Free, No Signup):** [Caffeine Half-Life & Sleep Cutoff Calculator](https://www.prefecturestea.com/caffeine-half-life-calculator) · [Zero-Tracking Embed Widget](https://www.prefecturestea.com/embed/caffeine-half-life)
+- **Companion Sleep Cutoff Guide:** [Matcha Before Bed? 64 mg Caffeine & Sleep Cutoff Guide](https://www.prefecturestea.com/learn/matcha-before-bed)
 
 ---
 
@@ -116,24 +118,27 @@ The validator checks:
 
 ---
 
-## Companion Open-Data Repositories (`CC-BY-4.0`)
+## Companion Open-Data Repositories & Live Tools (`CC-BY-4.0` Suite)
 
-This repository is the 7th release in the **Prefectures Tea** open-data series (all licensed `CC-BY-4.0`):
+This repository is part of the **Prefectures Tea** 7-repo open-data series (all licensed `CC-BY-4.0`):
 
-1. **[`carrabre/japanese-tea-production-data`](https://github.com/carrabre/japanese-tea-production-data)** — 100-year Japan green tea production (`1926–2025` MAFF), preliminary `2026` first flush, tencha output, Kyoto auction ratios & monthly powdered tea exports (`CSV` + `JSON`).
-2. **[`carrabre/japanese-tea-kanji-anki`](https://github.com/carrabre/japanese-tea-kanji-anki)** — Anki flashcard deck (`.apkg`) + `CSV`/`TSV`/`JSON` for reading 91 Japanese tea tin & supermarket label kanji terms.
-3. **[`carrabre/japan-konbini-tea-pocket-guide`](https://github.com/carrabre/japan-konbini-tea-pocket-guide)** — Phone lock-screen cheat sheet, printable pocket card PDF, and verified `JSON`/`CSV` dataset for decoding Japanese konbini & vending-machine bottled tea kanji.
-4. **[`carrabre/coffee-to-matcha-21-day-taper`](https://github.com/carrabre/coffee-to-matcha-21-day-taper)** — Printable 21-day Coffee-to-Matcha taper PDF, visual checklist, and USDA/MEXT/MAFF caffeine reference CSV.
-5. **[`carrabre/japanese-tea-brewing-and-caffeine-data`](https://github.com/carrabre/japanese-tea-brewing-and-caffeine-data)** — Verified Japanese tea brewing, MAFF/MEXT/USDA/CSPI caffeine, cultivar & matcha latte ratio `CSV`/`JSON` datasets + printable kitchen cheat-sheet PNG & PDF.
-6. **[`carrabre/japan-tea-regions-geo-data`](https://github.com/carrabre/japan-tea-regions-geo-data)** — Verified GeoJSON (RFC 7946), CSV, JSON & seasonal harvest calendar for Japan's 19 tea-growing prefectures + 2000×1400 editorial map PNG & printable US Letter atlas card PDF.
+- **Caffeine Half-Life & Sleep Cutoff Calculator:** [prefecturestea.com/caffeine-half-life-calculator](https://www.prefecturestea.com/caffeine-half-life-calculator) · [Embeddable Widget](https://www.prefecturestea.com/embed/caffeine-half-life)
+- **Japanese Tea Caffeine Calculator:** [prefecturestea.com/japanese-tea-caffeine-calculator](https://www.prefecturestea.com/japanese-tea-caffeine-calculator) · [Embeddable Widget](https://www.prefecturestea.com/embed/caffeine-calculator)
+- **Daily Caffeine Higher or Lower — Zero-Kanji 5-Round Game:** [prefecturestea.com/daily-caffeine-quiz](https://www.prefecturestea.com/daily-caffeine-quiz)
+- **Daily Japan Tea Map Quiz (Guess Today's Mystery Tea Prefecture):** [prefecturestea.com/daily-japan-tea-map-quiz](https://www.prefecturestea.com/daily-japan-tea-map-quiz)
+- **Coffee-to-Matcha Switch Planner:** [prefecturestea.com/coffee-to-matcha-switch-planner](https://www.prefecturestea.com/coffee-to-matcha-switch-planner)
+- **Matcha Before Bed? 64 mg Caffeine & Sleep Cutoff Guide:** [prefecturestea.com/learn/matcha-before-bed](https://www.prefecturestea.com/learn/matcha-before-bed)
+- **All Free Japanese Tea Tools & Zero-Tracking Embeds:** [prefecturestea.com/japanese-tea-tools](https://www.prefecturestea.com/japanese-tea-tools)
 
-**Explore live interactive tools & guides on Prefectures Tea:**
-- [Japanese Tea Caffeine Calculator](https://www.prefecturestea.com/japanese-tea-caffeine-calculator)
-- [Daily Caffeine Quiz](https://www.prefecturestea.com/daily-caffeine-quiz)
-- [Coffee-to-Matcha Switch Planner](https://www.prefecturestea.com/coffee-to-matcha-switch-planner)
-- [Matcha Before Bed? 64 mg Caffeine & Sleep Cutoff Guide](https://www.prefecturestea.com/learn/matcha-before-bed)
-- [All Free Japanese Tea Tools](https://www.prefecturestea.com/japanese-tea-tools)
-
+| Repository | Format & Deliverables | Interactive Companion |
+| :--- | :--- | :--- |
+| **[`carrabre/caffeine-half-life-and-sleep-data`](https://github.com/carrabre/caffeine-half-life-and-sleep-data)** *(this repo)* | EFSA 2h/4h/8h caffeine half-life decay matrix, 31-drink bedtime cutoff CSV/JSON, Python 3 CLI & PNG/PDF wall chart (`CC-BY-4.0`, [`v1.0.0`](https://github.com/carrabre/caffeine-half-life-and-sleep-data/releases/tag/v1.0.0)) | [Half-Life Calculator](https://www.prefecturestea.com/caffeine-half-life-calculator) · [Embed Half-Life](https://www.prefecturestea.com/embed/caffeine-half-life) |
+| **[`carrabre/japanese-tea-brewing-and-caffeine-data`](https://github.com/carrabre/japanese-tea-brewing-and-caffeine-data)** | Verified brewing, caffeine, cultivar & matcha latte CSV/JSON + printable kitchen cheat-sheet PNG & PDF | [Brew Calculator](https://www.prefecturestea.com/japanese-tea-brew-calculator) · [Caffeine Calculator](https://www.prefecturestea.com/japanese-tea-caffeine-calculator) · [Embed Caffeine](https://www.prefecturestea.com/embed/caffeine-calculator) |
+| **[`carrabre/coffee-to-matcha-21-day-taper`](https://github.com/carrabre/coffee-to-matcha-21-day-taper)** | Printable 21-day coffee-to-matcha taper tracker PDF, visual checklist & caffeine CSV | [Switch Planner](https://www.prefecturestea.com/coffee-to-matcha-switch-planner) · [Half-Life Calculator](https://www.prefecturestea.com/caffeine-half-life-calculator) |
+| **[`carrabre/japan-tea-regions-geo-data`](https://github.com/carrabre/japan-tea-regions-geo-data)** | 19 verified Japanese tea prefectures as RFC 7946 GeoJSON/CSV/JSON, 14-row Shincha harvest calendar & PNG/PDF atlas (`CC-BY-4.0`, [`v1.0.0`](https://github.com/carrabre/japan-tea-regions-geo-data/releases/tag/v1.0.0)) | [Interactive Tea Map](https://www.prefecturestea.com/japanese-tea-map) · [Daily Map Quiz](https://www.prefecturestea.com/daily-japan-tea-map-quiz) · [Embed Map](https://www.prefecturestea.com/embed/japan-tea-map) |
+| **[`carrabre/japanese-tea-production-data`](https://github.com/carrabre/japanese-tea-production-data)** | 100-year MAFF tea production, tencha output, Kyoto price ratios & export CSV/JSON + Colab notebook | [Data Explorer](https://www.prefecturestea.com/data/japanese-tea-production) · [Embed Charts](https://www.prefecturestea.com/embed/tea-production-chart) |
+| **[`carrabre/japanese-tea-kanji-anki`](https://github.com/carrabre/japanese-tea-kanji-anki)** | 91-card Japanese tea label kanji Anki deck (`.apkg`) + CSV/TSV/JSON | [Label Quiz](https://www.prefecturestea.com/japanese-tea-label-quiz) · [Label Decoder](https://www.prefecturestea.com/japanese-tea-label-decoder) |
+| **[`carrabre/japan-konbini-tea-pocket-guide`](https://github.com/carrabre/japan-konbini-tea-pocket-guide)** | 13 verified PET bottle teas JSON/CSV + `1080×1920` lock-screen PNG & printable pocket PDF | [Bottled Tea Guide](https://www.prefecturestea.com/learn/japanese-bottled-tea-guide) |
 ---
 
 ## License & Citation

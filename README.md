@@ -18,6 +18,7 @@ Download ready-to-print reference charts from the [GitHub Release `v1.0.0`](http
 - **`caffeine-half-life-bedtime-chart.pdf`** — 1-page printable **US Letter** (`8.5 × 11 in`, `612×792 pt`) vector reference sheet with full decay curves, cutoff schedule, and evening zero-caffeine swaps.
 - **Interactive Web Calculator (Free, No Signup):** [Caffeine Half-Life & Sleep Cutoff Calculator](https://www.prefecturestea.com/caffeine-half-life-calculator) · [Zero-Tracking Embed Widget](https://www.prefecturestea.com/embed/caffeine-half-life)
 - **Companion Sleep Cutoff Guide:** [Matcha Before Bed? 64 mg Caffeine & Sleep Cutoff Guide](https://www.prefecturestea.com/learn/matcha-before-bed)
+- **Caffeine Across Japanese Teas, Konbini Bottles & Coffee:** [Japanese Tea Caffeine Guide](https://www.prefecturestea.com/japanese-tea-caffeine-guide)
 
 ---
 

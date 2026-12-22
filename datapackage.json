@@ -1,0 +1,59 @@
+{
+  "profile": "tabular-data-package",
+  "name": "caffeine-half-life-and-sleep-data",
+  "title": "Caffeine Half-Life, Pharmacokinetic Decay & Sleep Cutoff Open Data",
+  "description": "EFSA 2h/4h/8h caffeine half-life exponential decay matrix, 31-drink caffeine reference table (coffee, matcha, sencha, gyokuro, hojicha, konbini bottled teas), and bedtime cutoff schedules.",
+  "homepage": "https://www.prefecturestea.com/caffeine-half-life-calculator",
+  "version": "1.0.0",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "EFSA Scientific Opinion on the Safety of Caffeine (2015)",
+      "path": "https://www.efsa.europa.eu/en/efsajournal/pub/4102"
+    },
+    {
+      "title": "Japan MAFF Caffeine in Foods Reference",
+      "path": "https://www.maff.go.jp/j/syouan/seisaku/risk_analysis/priority/hazard_chem/caffeine.html"
+    },
+    {
+      "title": "Prefectures Tea Caffeine Half-Life & Sleep Cutoff Calculator",
+      "path": "https://www.prefecturestea.com/caffeine-half-life-calculator"
+    }
+  ],
+  "resources": [
+    {
+      "name": "caffeine-drinks-csv",
+      "path": "data/caffeine-drinks.csv",
+      "title": "Caffeine content (mg) for 31 coffee, matcha, Japanese tea, and konbini drinks",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "caffeine-drinks-json",
+      "path": "data/caffeine-drinks.json",
+      "title": "Structured JSON reference for 31 caffeinated drinks with primary source citations",
+      "format": "json",
+      "mediatype": "application/json"
+    },
+    {
+      "name": "efsa-half-life-decay-matrix",
+      "path": "data/efsa-half-life-decay-matrix.csv",
+      "title": "EFSA 2h / 4h / 8h exponential caffeine decay matrix across 0–24 hours",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "bedtime-cutoff-schedule",
+      "path": "data/bedtime-cutoff-schedule.csv",
+      "title": "Pre-computed bedtime cutoff hours across 31 drinks and bedtime caffeine ceilings",
+      "format": "csv",
+      "mediatype": "text/csv"
+    }
+  ]
+}

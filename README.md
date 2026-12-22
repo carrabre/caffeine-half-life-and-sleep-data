@@ -121,7 +121,7 @@ The validator checks:
 
 ## Companion Open-Data Repositories & Live Tools (`CC-BY-4.0` Suite)
 
-This repository is part of the **Prefectures Tea** 7-repo open-data series (all licensed `CC-BY-4.0`):
+This repository is part of the **Prefectures Tea** 9-repo open-data & tools suite (8 `CC-BY-4.0` datasets + `MIT` MCP server):
 
 - **Caffeine Half-Life & Sleep Cutoff Calculator:** [prefecturestea.com/caffeine-half-life-calculator](https://www.prefecturestea.com/caffeine-half-life-calculator) · [Embeddable Widget](https://www.prefecturestea.com/embed/caffeine-half-life)
 - **Japanese Tea Caffeine Calculator:** [prefecturestea.com/japanese-tea-caffeine-calculator](https://www.prefecturestea.com/japanese-tea-caffeine-calculator) · [Embeddable Widget](https://www.prefecturestea.com/embed/caffeine-calculator)
@@ -140,13 +140,18 @@ This repository is part of the **Prefectures Tea** 7-repo open-data series (all 
 | **[`carrabre/japanese-tea-production-data`](https://github.com/carrabre/japanese-tea-production-data)** | 100-year MAFF tea production, tencha output, Kyoto price ratios & export CSV/JSON + Colab notebook | [Data Explorer](https://www.prefecturestea.com/data/japanese-tea-production) · [Embed Charts](https://www.prefecturestea.com/embed/tea-production-chart) |
 | **[`carrabre/japanese-tea-kanji-anki`](https://github.com/carrabre/japanese-tea-kanji-anki)** | 91-card Japanese tea label kanji Anki deck (`.apkg`) + CSV/TSV/JSON | [Label Quiz](https://www.prefecturestea.com/japanese-tea-label-quiz) · [Label Decoder](https://www.prefecturestea.com/japanese-tea-label-decoder) |
 | **[`carrabre/japan-konbini-tea-pocket-guide`](https://github.com/carrabre/japan-konbini-tea-pocket-guide)** | 13 verified PET bottle teas JSON/CSV + `1080×1920` lock-screen PNG & printable pocket PDF | [Bottled Tea Guide](https://www.prefecturestea.com/learn/japanese-bottled-tea-guide) |
+| **[`carrabre/japanese-green-tea-cafe-operations-kit`](https://github.com/carrabre/japanese-green-tea-cafe-operations-kit)** | Café & restaurant sencha lb/kg yields, 1–5 gal cold-brew batches, cost-per-cup CSV/JSON & US FDA compliance (`CC-BY-4.0`) | [Wholesale Hub](https://www.prefecturestea.com/wholesale) · [Embed Calculator](https://www.prefecturestea.com/embed/wholesale-calculator) |
+| **[`carrabre/prefectures-tea-mcp`](https://github.com/carrabre/prefectures-tea-mcp)** | Free zero-key MCP server, CLI & Agent Skill for caffeine half-life, brewing, kanji & MAFF stats (`MIT`) | [All Tools & Embeds](https://www.prefecturestea.com/japanese-tea-tools) · [`llms.txt`](https://www.prefecturestea.com/llms.txt) |
+
+**Free Printables & Machine-Readable Index on Prefectures Tea:** [Printable Tea Charts](https://www.prefecturestea.com/printable-tea-charts) · [Printable Japan Maps](https://www.prefecturestea.com/printable-japan-map) · [Seamless Japanese Patterns](https://www.prefecturestea.com/japanese-patterns) · [All Interactive Tools](https://www.prefecturestea.com/japanese-tea-tools) · [MAFF Open Data Explorer](https://www.prefecturestea.com/data/japanese-tea-production) · [`llms.txt`](https://www.prefecturestea.com/llms.txt) · [`ai-catalog.json`](https://www.prefecturestea.com/.well-known/ai-catalog.json)
+
 ---
 
 ## License & Citation
 
 - **License:** Creative Commons Attribution 4.0 International ([`CC-BY-4.0`](LICENSE)).
 - **Source Attribution:** Full source list in [`NOTICE`](NOTICE). Japanese government statistics (MAFF / MEXT) are compatible with `CC-BY-4.0` under Japan's [Public Data License 1.0](https://www.digital.go.jp/resources/open_data/public_data_license_v1.0).
-- **Citation Metadata:** See [`.zenodo.json`](.zenodo.json).
+- **Citation & Package Metadata:** See [`CITATION.cff`](CITATION.cff), [`datapackage.json`](datapackage.json), and [`.zenodo.json`](.zenodo.json).
 
 ```text
 Carrabre, Alex (2026). Caffeine Half-Life, Pharmacokinetic Decay & Sleep Cutoff Open Data (v1.0.0).

@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+title: "Caffeine Half-Life, Pharmacokinetic Decay & Sleep Cutoff Open Data"
+message: "If you use this caffeine half-life decay matrix, drink dataset, or bedtime cutoff CLI, please cite Prefectures Tea and link to the interactive calculator."
+type: dataset
+authors:
+  - name: "Prefectures Tea"
+    website: "https://www.prefecturestea.com"
+repository-code: "https://github.com/carrabre/caffeine-half-life-and-sleep-data"
+url: "https://www.prefecturestea.com/caffeine-half-life-calculator"
+version: "1.0.0"
+date-released: "2026-12-22"
+license: "CC-BY-4.0"
+keywords:
+  - caffeine
+  - caffeine-half-life
+  - sleep
+  - efsa
+  - pharmacokinetics
+  - japanese-tea
+  - matcha
+  - coffee
+  - open-data

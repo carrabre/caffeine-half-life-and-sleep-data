@@ -19,6 +19,8 @@ Download ready-to-print reference charts from the [GitHub Release `v1.0.0`](http
 - **Interactive Web Calculator (Free, No Signup):** [Caffeine Half-Life & Sleep Cutoff Calculator](https://www.prefecturestea.com/caffeine-half-life-calculator) · [Zero-Tracking Embed Widget](https://www.prefecturestea.com/embed/caffeine-half-life)
 - **Companion Sleep Cutoff Guide:** [Matcha Before Bed? 64 mg Caffeine & Sleep Cutoff Guide](https://www.prefecturestea.com/learn/matcha-before-bed)
 - **Caffeine Across Japanese Teas, Konbini Bottles & Coffee:** [Japanese Tea Caffeine Guide](https://www.prefecturestea.com/japanese-tea-caffeine-guide)
+- **2027 Dated Caffeine Planners & Policy Guides:** [Ramadan 2027 Caffeine Taper Planner](https://www.prefecturestea.com/ramadan-caffeine-plan-2027) · [England 2027 Under-16 Energy Drink Ban Guide](https://www.prefecturestea.com/energy-drink-ban-england-2027)
+- **Hosted Streamable HTTP MCP Endpoint (no auth):** `https://www.prefecturestea.com/mcp` (`plan_caffeine_cutoff` & `find_drink_caffeine`; overview at [prefecturestea.com/agents](https://www.prefecturestea.com/agents))
 
 ---
 
